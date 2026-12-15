@@ -122,3 +122,7 @@ python -m pytest tests    # code/link detection tests
 | `verifypop/setup_window.py` | The Settings window |
 | `verifypop/msauth.py` | Sign in with Microsoft (MSAL) |
 | `verifypop/autostart.py`, `shortcuts.py` | Start with Windows, Desktop/Start Menu shortcuts |
+
+## License
+
+MIT. See [LICENSE](LICENSE).
