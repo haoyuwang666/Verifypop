@@ -1,0 +1,6 @@
+pystray>=0.19
+pillow>=10
+keyring>=24
+pywin32>=306
+customtkinter>=5.2
+msal>=1.28
