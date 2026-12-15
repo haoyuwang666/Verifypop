@@ -1,5 +1,7 @@
 # VerifyPop
 
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
+
 **A Windows tray app that watches your inbox and pops up login verification codes and sign-in links the moment they arrive, with the code already copied.**
 
 VerifyPop runs quietly in the Windows system tray and watches your Gmail or Outlook inbox. When a
@@ -7,7 +9,7 @@ verification or sign-in email arrives, it shows a pop-up with the code copied to
 button for any sign-in link. It works with English and Chinese emails, and skips login alerts and
 promotions. It never changes, moves, deletes or marks your mail as read.
 
-![Pop-up](docs/popup.png)
+<p align="center"><img src="docs/demo.gif" alt="VerifyPop demo: a code email arrives, the pop-up shows the code already copied, and it is pasted into the sign-in page" width="720"></p>
 
 ## Features
 
